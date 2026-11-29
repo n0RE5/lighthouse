@@ -30,7 +30,7 @@ lighthouse.biome_palettes = {
     {"mountain", "Alpine Heights", "Snowy Plains", "#8daecb", "#cbd8e1", "#17253c", 0.95, 1.3, {22,31,48}, 0.13, 500, sun_rays = 0.065, glow_strength = 2},
     {"swamp", "Wetlands", "Swamp", "#9eb7af", "#c1cbb0", "#1a2927", 0.96, 1.4, {22,31,23}, 0.14, 180, sun_rays = 0.055, glow_strength = 2.1},
     {"mangrove", "Mangroves", "Swamp", "#92b4b4", "#bed1bd", "#172b2c", 1.00, 1.4, {16,29,27}, 0.15, 200, sun_rays = 0.055, glow_strength = 2.175},
-    {"magical_forest", "Enchanted Forest", scenes = {day = "Magical Forest", night = "Magical Forest Night"}, phase_glow_strength = 2.65},
+    {"magical_forest", "Enchanted Forest", scenes = {day = "Magical Forest", night = "Magical Forest Night"}, phase_glow_strength = 2.35},
     {"mushroom", "Liminal Mushrooms", "Liminal Mushroom Day", "#6b8eac", "#b3b5b3", "#211629", 1.07, 1.35, {26,20,41}, 0.18, 155, sun_rays = 0.045, glow_strength = 2.35},
     {"tawny_woods", "Tawny Woods", scenes = {
         day = "Golden Hour",

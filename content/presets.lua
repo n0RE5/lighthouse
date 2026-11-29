@@ -123,12 +123,12 @@ local profiles = {
     {"Underground", {lighting = {bloom = {strength_factor = 1.25}, saturation = 0.93, shadows = {intensity = 0}, volumetric_light = {strength = 0}}, sky = {clouds = false}, sun = {visible = false}, moon = {visible = false}, stars = {visible = false}}},
     {"Deep Cave", {lighting = {bloom = {strength_factor = 1.25}, saturation = 0.82, shadows = {intensity = 0}, volumetric_light = {strength = 0}, static = {light_curve = lighthouse.curve("Deep Darkness")}}, sky = {clouds = false}, sun = {visible = false}, moon = {visible = false}, stars = {visible = false}}},
     {"Underwater", {lighting = {volumetric_light = {strength = 0.05}, bloom = {strength_factor = 1.25}, saturation = 0.84, shadows = {intensity = 0.12}}, sky = {fog = {fog_distance = 45, fog_start = 0.25, fog_color = "#497b92ff"}}, clouds = {density = 0}}},
-    {"Magical Forest", {lighting = {saturation = 1.12, bloom = {intensity = 0.24, strength_factor = 1.75, radius = 3.2}, volumetric_light = {strength = 0.045}}, sky = {fog = {fog_distance = 180, fog_start = 0.6, fog_color = "#a6c5b7ff"}}}},
+    {"Magical Forest", {lighting = {saturation = 1.12, bloom = {intensity = 0.20, strength_factor = 1.75, radius = 3.2}, volumetric_light = {strength = 0.045}}, sky = {fog = {fog_distance = 180, fog_start = 0.6, fog_color = "#a6c5b7ff"}}}},
     {"Magical Forest Night", {
         lighting = {volumetric_light = {strength = 0},
             saturation = 0.95,
             exposure = {exposure_correction = -0.35},
-            bloom = {intensity = 0.22, strength_factor = 1.3, radius = 3},
+            bloom = {intensity = 0.20, strength_factor = 1.3, radius = 3},
         },
         sky = {
             sky_color = {night_sky = "#100d20", night_horizon = "#231936", indoors = "#15131e",
