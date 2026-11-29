@@ -69,3 +69,18 @@ function lighthouse.style_builtin_profile(name, profile)
     end
     return lighthouse.merge(profile, {lighting = lighting})
 end
+
+-- function lighthouse.style_directional_sky(profile, sun_tint, moon_tint, sky_fog)
+--     local result = lighthouse.merge(profile, {
+--         sky = {sky_color = {
+--             fog_tint_type = "custom", fog_sun_tint = sun_tint, fog_moon_tint = moon_tint,
+--         }},
+--     })
+--     if result.sky.type == "regular" then
+--         result.sun.sunrise_visible = true
+--         if sky_fog then
+--             result.sky.fog.fog_color = "#00000000"
+--         end
+--     end
+--     return result
+-- end
