@@ -12,7 +12,7 @@ lighthouse.config = {
     hold_time = number_setting("lighthouse_hold_time", 4, 0, 60),
     detection_radius = number_setting("lighthouse_detection_radius", 12, 1, 20),
     ocean_water_count = number_setting("lighthouse_ocean_water_count", 200, 0, 68921),
-    automatic = core.settings:get_bool("lighthouse_automatic", false),
+    automatic = core.settings:get_bool("lighthouse_automatic", true),
     mtg_clouds = core.settings:get_bool("lighthouse_mtg_clouds", false),
 }
 
